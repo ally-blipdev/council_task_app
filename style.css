@@ -1,0 +1,20 @@
+:root{--navy:#14285a;--bg:#eef0f4;--line:#d5d9e2}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 system-ui,sans-serif;background:var(--bg);color:#1b2030;display:flex;min-height:100vh}
+nav{background:var(--navy);width:200px;padding:16px;display:flex;flex-direction:column;gap:4px}
+nav[hidden]{display:none}
+nav button{background:none;text-align:left}
+nav button.on{background:#ffffff2b}
+main{flex:1;padding:24px;max-width:900px;margin:0 auto}
+.box{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px;margin-bottom:12px;overflow-x:auto}
+input,select,textarea{width:100%;padding:8px;margin:4px 0 10px;border:1px solid var(--line);border-radius:6px;font:inherit}
+input[type=checkbox]{width:auto;margin-right:8px}
+button{background:var(--navy);color:#fff;border:0;border-radius:6px;padding:8px 14px;cursor:pointer;font:inherit;margin-right:6px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px}
+.stats b{display:block;font-size:28px}
+.tag{padding:2px 8px;border-radius:99px;font-size:13px;background:#e3e5ea}
+.Pending{background:#ffe58a}.Ongoing{background:#ffc27a}.Completed{background:#a9e5b5}.Overdue{background:#ffadad}.For{background:#d9c2ff}
+progress{width:100%}
+td,th{text-align:left;padding:8px;border-bottom:1px solid var(--line)}
+table{width:100%;border-collapse:collapse}
+@media(max-width:640px){body{display:block}nav{width:100%;flex-direction:row;flex-wrap:wrap}main{padding:12px}}
